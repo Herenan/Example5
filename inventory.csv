@@ -1,0 +1,4 @@
+product_id,name,category,quantity,warehouse_location
+P001,Laptop Pro X,Electronics,25,A1-01
+P002,Coffee Maker,Home Appliances,50,B2-05
+P003,Python Programming Book,Books,120,C1-10

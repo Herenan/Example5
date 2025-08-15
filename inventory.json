@@ -1,0 +1,29 @@
+[
+    {
+        "product_id": "P001",
+        "name": "Laptop Pro X",
+        "category": "Electronics",
+        "stock_details": {
+            "quantity": 25,
+            "warehouse_location": "A1-01"
+        }
+    },
+    {
+        "product_id": "P002",
+        "name": "Coffee Maker",
+        "category": "Home Appliances",
+        "stock_details": {
+            "quantity": 50,
+            "warehouse_location": "B2-05"
+        }
+    },
+    {
+        "product_id": "P003",
+        "name": "Python Programming Book",
+        "category": "Books",
+        "stock_details": {
+            "quantity": 120,
+            "warehouse_location": "C1-10"
+        }
+    }
+]
